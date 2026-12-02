@@ -201,6 +201,9 @@ Developed with passion for the **NASA Space Apps Challenge 2026 (Surat)**:
 | **Tanay Sunil Puranik** | `@spaceking` | UI/UX Design & Mission Operations Interface |
 | **Mansi Solanki** | `@mansisolanki` | Aerospace Research & Mission Profiles |
 
+### 🎓 Project Mentor
+* **Nirali Nanavati** — Project Mentor & Academic Advisor
+
 ---
 
 ## 📜 References
