@@ -202,7 +202,7 @@ Developed with passion for the **NASA Space Apps Challenge 2026 (Surat)**:
 | **Mansi Solanki** | `@mansisolanki` | Aerospace Research & Mission Profiles |
 
 ### 🎓 Project Mentor
-* **Nirali Nanavati** — Project Mentor & Academic Advisor
+* **Dr. Nirali Nanavati** — Project Mentor & Academic Advisor
 
 ---
 
